@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "tubescreen",
+  "version": "${version}",
+  "name": "TubeScreen",
+  "description": "Соединяемые блоки экрана с YouTube-интерфейсом, плейлистом, пультом ДУ, мультиплеер-синхронизацией и локальным ffmpeg/yt-dlp видеодвижком.",
+  "authors": ["TubeScreen"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/tubescreen/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.tubescreen.TubeScreenMod"
+    ],
+    "client": [
+      "dev.tubescreen.client.TubeScreenClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
